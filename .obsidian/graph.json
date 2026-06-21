@@ -1,0 +1,30 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": true,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "section:(Materiales)",
+      "color": {
+        "a": 1,
+        "rgb": 1114367
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.458333333333333,
+  "repelStrength": 14.6875,
+  "linkStrength": 1,
+  "linkDistance": 30,
+  "scale": 0.9999999999999913,
+  "close": true
+}

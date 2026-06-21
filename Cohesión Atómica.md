@@ -1,0 +1,1 @@
+Es la propiedad de los átomos en establecer enlaces electrostáticos con otros elementos, mediante el [[Electrón]].  
